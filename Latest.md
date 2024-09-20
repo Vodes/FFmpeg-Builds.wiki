@@ -1,9 +1,13 @@
 # Latest Autobuilds
 
-[linux64-nonfree](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-08-13-12-21/ffmpeg-N-116617-g9e3b5b8a26-linux64-nonfree.tar.xz)
+[linux64-nonfree-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-linux64-nonfree-7.0.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-08-13-12-21/ffmpeg-N-116617-g9e3b5b8a26-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-linuxarm64-nonfree-7.0.tar.xz)
 
-[win64-nonfree-shared](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-08-13-12-21/ffmpeg-N-116617-g9e3b5b8a26-win64-nonfree-shared.zip)
+[win64-nonfree-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-win64-nonfree-7.0.zip)
 
-[win64-nonfree](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-08-13-12-21/ffmpeg-N-116617-g9e3b5b8a26-win64-nonfree.zip)
+[win64-nonfree-shared-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-win64-nonfree-shared-7.0.zip)
+
+[winarm64-nonfree-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-winarm64-nonfree-7.0.zip)
+
+[winarm64-nonfree-shared-7.0](https://github.com/Vodes/FFmpeg-Builds/releases/download/autobuild-2024-09-19-23-57/ffmpeg-n7.0.2-18-g3e6cec1286-winarm64-nonfree-shared-7.0.zip)
